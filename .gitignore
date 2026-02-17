@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pkl
+/.env
+.DS_Store
+faiss_index.bin
+embeddings.npy
+joblib_model.pkl
